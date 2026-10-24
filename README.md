@@ -33,6 +33,16 @@ DeepSeek Harness 相关：
 - [show-me](show-me/SKILL.md) — 用简洁图示、代码结构草图和聚焦的 HTML 工件帮你可视化地理解当前主题。
 - [source-reading](source-reading/SKILL.md) — 带 AI 精读大型开源仓库：四阶段工作流产出每句话可回溯到源码行的书稿/课程/文档，配机器校验器防幻觉。
 
+### 科研绘图
+
+- [academic-figure-workflow](academic-figure-workflow/SKILL.md) — 从论文文本与视觉参考完成原生可编辑 PPT figure、局部修订及出版导出。
+- [academic-figure-designer](academic-figure-designer/SKILL.md) — 确定视觉层级、参考风格、共享几何及重复面板对齐。
+- [academic-figure-draft-analyzer](academic-figure-draft-analyzer/SKILL.md) — 从正文提取有科学依据的标签、关系与机制重点。
+- [academic-figure-architecture-extractor](academic-figure-architecture-extractor/SKILL.md) — 分离参考图的科学内容、视觉语言及可编辑范围。
+- [academic-repo-analyzer](academic-repo-analyzer/SKILL.md) — 以代码证据核对数据、梯度与训练路径。
+
+完整插件、素材与发布包见 [Academic Visual Library](https://github.com/UnknownObject777/academic-visual-library)。五个技能版本为 v5.0.0；关联依赖需一起安装。
+
 ### 其他用途
 
 - [asu](asu/SKILL.md) — 中文求职经历酥化技能：根据目标岗位把真实经历重组为清晰的岗位定位、简历要点、项目亮点和 HR 开场白。
