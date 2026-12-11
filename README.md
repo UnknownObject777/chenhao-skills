@@ -6,6 +6,7 @@
 
 ### 开发
 
+- [skill-workbench](skill-workbench/SKILL.md) — 写、测、改 Claude Code skills，区分触发测试和行为对照。
 - [retro](retro/SKILL.md) — 对一段编码会话做复盘回顾。
 - [skill-doctor](skill-doctor/SKILL.md) — 用效率与代码质量评分规约给仓库的 agent skills 打分，并起草具体的技能修改建议。
 - [thermo-nuclear-code-quality-review](thermo-nuclear-code-quality-review/SKILL.md) — 极严格的可维护性审查：抽象质量、巨型文件、面条式条件膨胀。
